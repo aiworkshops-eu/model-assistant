@@ -341,6 +341,14 @@ def main() -> None:
     max_params = config.get("max_parameters_b", 200)
     models = filter_by_params(models, max_params)
 
+    # Step 5: Clean up orphaned model cards
+    kept_cards = {m["model_card_path"] for m in models if m.get("model_card_path")}
+    for card_file in cards_dir.glob("*.md"):
+        relative = str(card_file.relative_to(cards_dir.parent))
+        if relative not in kept_cards:
+            card_file.unlink()
+            log.info("Removed orphaned card: %s", card_file.name)
+
     # Sort by downloads descending
     models.sort(key=lambda m: m.get("downloads_30d", 0), reverse=True)
 
