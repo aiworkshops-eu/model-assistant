@@ -35,47 +35,47 @@ MODEL_CARDS_DIR = PROJECT_ROOT / "data" / "model_cards"
 # Maps (regex pattern, optional setting filter) -> standardized key.
 # Patterns are matched case-insensitively against the first-column text.
 BENCHMARK_MAP: list[tuple[str, str]] = [
-    (r"^MMLU[- ]?Pro$", "mc_mmlu_pro"),
-    (r"^MMLU[- ]?Redux$", "mc_mmlu_redux"),
-    (r"^GPQA(?:[- ]?D(?:iamond)?)?$", "mc_gpqa"),
-    (r"^SuperGPQA$", "mc_supergpqa"),
-    (r"^AIME\s*2?5$", "mc_aime25"),
-    (r"^AIME\s*2?4$", "mc_aime24"),
-    (r"^HMMT\s*2?5$", "mc_hmmt25"),
-    (r"^LiveCodeBench.*$", "mc_livecodebench"),
-    (r"^LCB\s*v?\d*.*$", "mc_livecodebench"),
-    (r"^HumanEval\+?(?:Plus)?$", "mc_humaneval_plus"),
-    (r"^Human[- ]?eval$", "mc_humaneval"),
-    (r"^IFEval(?:\s+Strict)?$", "mc_ifeval"),
-    (r"^IFBench.*$", "mc_ifbench"),
-    (r"^SWE[- ]?bench\s*(?:Verified)?(?:\s*\(OpenHands\))?$", "mc_swe_bench_verified"),
-    (r"^LiveBench.*$", "mc_livebench"),
-    (r"^Arena[- ]?Hard.*$", "mc_arena_hard"),
-    (r"^Aider[- ]?Polyglot$", "mc_aider_polyglot"),
-    (r"^HLE(?:\s*\(Text[- ]only\))?$", "mc_hle"),
-    (r"^MATH(?:\s+Lvl\s*5)?$", "mc_math"),
-    (r"^GSM8K$", "mc_gsm8k"),
-    (r"^BBH$", "mc_bbh"),
-    (r"^BIG[- ]Bench\s+Hard$", "mc_bbh"),
-    (r"^OmniMath$", "mc_omnimath"),
-    (r"^MMLU$", "mc_mmlu"),
-    (r"^MMLU[- ]?ProX.*$", "mc_mmlu_prox"),
-    (r"^MultiPL[- ]E$", "mc_multiple"),
-    (r"^BFCL[- ]?v?\d*$", "mc_bfcl"),
-    (r"^WritingBench$", "mc_writingbench"),
-    (r"^Creative\s+Writing.*$", "mc_creative_writing"),
-    (r"^ZebraLogic$", "mc_zebralogic"),
-    (r"^SciCode.*$", "mc_scicode"),
-    (r"^MiniF2F\s+pass@1$", "mc_minif2f"),
-    (r"^MBPP\s*\+?(?:Plus)?$", "mc_mbpp_plus"),
-    (r"^BigCodeBench.*$", "mc_bigcodebench"),
-    (r"^HealthBench$", "mc_healthbench"),
-    (r"^BrowseComp$", "mc_browsecomp"),
-    (r"^Terminal[- ]?Bench.*$", "mc_terminalbench"),
-    (r"^Frames$", "mc_frames"),
-    (r"^MultiIF$", "mc_multiif"),
-    (r"^INCLUDE$", "mc_include"),
-    (r"^PolyMATH$", "mc_polymath"),
+    (r"^MMLU[- ]?Pro$", "mmlu_pro"),
+    (r"^MMLU[- ]?Redux$", "mmlu_redux"),
+    (r"^GPQA(?:[- ]?D(?:iamond)?)?$", "gpqa"),
+    (r"^SuperGPQA$", "supergpqa"),
+    (r"^AIME\s*2?5$", "aime25"),
+    (r"^AIME\s*2?4$", "aime24"),
+    (r"^HMMT\s*2?5$", "hmmt25"),
+    (r"^LiveCodeBench.*$", "livecodebench"),
+    (r"^LCB\s*v?\d*.*$", "livecodebench"),
+    (r"^HumanEval\+?(?:Plus)?$", "humaneval_plus"),
+    (r"^Human[- ]?eval$", "humaneval"),
+    (r"^IFEval(?:\s+Strict)?$", "ifeval"),
+    (r"^IFBench.*$", "ifbench"),
+    (r"^SWE[- ]?bench\s*(?:Verified)?(?:\s*\(OpenHands\))?$", "swe_bench_verified"),
+    (r"^LiveBench.*$", "livebench"),
+    (r"^Arena[- ]?Hard.*$", "arena_hard"),
+    (r"^Aider[- ]?Polyglot$", "aider_polyglot"),
+    (r"^HLE(?:\s*\(Text[- ]only\))?$", "hle"),
+    (r"^MATH(?:\s+Lvl\s*5)?$", "math"),
+    (r"^GSM8K$", "gsm8k"),
+    (r"^BBH$", "bbh"),
+    (r"^BIG[- ]Bench\s+Hard$", "bbh"),
+    (r"^OmniMath$", "omnimath"),
+    (r"^MMLU$", "mmlu"),
+    (r"^MMLU[- ]?ProX.*$", "mmlu_prox"),
+    (r"^MultiPL[- ]E$", "multiple"),
+    (r"^BFCL[- ]?v?\d*$", "bfcl"),
+    (r"^WritingBench$", "writingbench"),
+    (r"^Creative\s+Writing.*$", "creative_writing"),
+    (r"^ZebraLogic$", "zebralogic"),
+    (r"^SciCode.*$", "scicode"),
+    (r"^MiniF2F\s+pass@1$", "minif2f"),
+    (r"^MBPP\s*\+?(?:Plus)?$", "mbpp_plus"),
+    (r"^BigCodeBench.*$", "bigcodebench"),
+    (r"^HealthBench$", "healthbench"),
+    (r"^BrowseComp$", "browsecomp"),
+    (r"^Terminal[- ]?Bench.*$", "terminalbench"),
+    (r"^Frames$", "frames"),
+    (r"^MultiIF$", "multiif"),
+    (r"^INCLUDE$", "include"),
+    (r"^PolyMATH$", "polymath"),
 ]
 
 # Compiled patterns for performance
@@ -528,9 +528,9 @@ def main() -> None:
     print(f"{'=' * 80}")
     for m in models:
         bench = m.get("benchmarks", {})
-        mc_keys = [k for k in bench if k.startswith("mc_")]
-        if mc_keys:
-            print(f"  {m['id']:<55s}  {len(mc_keys):>2} mc scores")
+        n_scores = len(bench)
+        if n_scores:
+            print(f"  {m['id']:<55s}  {n_scores:>2} scores")
     print(f"\nExtracted model card benchmarks for {total_extracted} models")
 
     with open(args.input, "w") as f:
