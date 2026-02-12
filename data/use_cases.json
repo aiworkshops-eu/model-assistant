@@ -1,0 +1,13 @@
+{
+  "General-purpose assistant": "Helpful, well-rounded conversational AI for everyday tasks. Answers questions, follows instructions, and provides clear explanations across diverse topics. Overall chat quality, helpfulness, and general knowledge.",
+  "Code generation": "Writing new code from descriptions or specifications. Generating functions, classes, and scripts in Python and other programming languages. Algorithmic problem solving, data structures, and competitive programming.",
+  "Software engineering": "Working in real-world codebases: diagnosing bugs, fixing issues, editing existing code, and navigating large projects. Autonomous software development across multiple files and languages.",
+  "Math and reasoning": "Solving mathematical problems from basic arithmetic to competition-level math. Algebra, geometry, number theory, combinatorics, calculus, and formal proofs. Multi-step logical and quantitative reasoning.",
+  "Science and research": "Answering expert-level questions in physics, chemistry, biology, and other sciences. Graduate and PhD-level domain knowledge, scientific reasoning, and research assistance.",
+  "Creative writing": "Generating stories, articles, essays, and other creative content. Storytelling, literary style, coherence, and writing craft across multiple genres.",
+  "Instruction following": "Precisely following formatting rules, structural constraints, and specific output requirements. Reliable compliance with word counts, output formats, keywords, and detailed prompt specifications.",
+  "Tool use and agents": "Calling functions, using APIs, browsing the web, and executing code as part of multi-step workflows. Autonomous agent tasks including parameter extraction, tool selection, and iterative problem solving.",
+  "Multilingual tasks": "Understanding and generating text in languages beyond English. Translation, multilingual knowledge, cultural context, and following instructions across diverse languages.",
+  "Data analysis": "Interpreting structured data, tables, and statistics. Extracting insights, performing calculations on datasets, and reasoning about quantitative information.",
+  "DevOps and CLI automation": "Running shell commands, managing servers, and automating system administration tasks. Command-line operations, scripting, and infrastructure management."
+}

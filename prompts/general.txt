@@ -5,3 +5,14 @@ I want to develop a static website that helps users to choose an open model from
 * Most important benchmarks on leaderboards
 
 First let's collect a list of sources and make a proposal what data fields we need.
+
+---
+
+Now create a single HTML web application in the folder `/app` with the following requirements:
+
+1) The whole app is in the file `index.html`.
+2) Any Javascript files are in the folder `/app/js/`, we want to use vanilla JS.
+3) Choose an appropriate library for in-browser text search, distance-based. We want to compare a given use case description (either from our list or entered by the user).
+4) The UI of the app is very simple. We will present a text box where the user can enter the use case description. Below a list of use case title, with a hover that show the description, the user can select one title. The user then clicks on a submit button below.
+5) We start the text comparison and show the models listed by it's benchmark scores. The scores are weighted by it's distance/matching score from the use case description. We show the general score and how we calculated it from the individual benchmark scores.
+6) We can pre-calculate any embeddings or other important features (e.g. keywords) from the use cases and the benchmarks if necessary. All data that we need must be copied or generated in the `/app/data` folder. Build a script for that if necessary.

@@ -1,0 +1,290 @@
+[
+  {
+    "id": "Qwen/Qwen3-4B-Instruct-2507",
+    "parameters_b": 4.02,
+    "is_moe": false,
+    "context_length": 262144,
+    "benchmarks": {
+      "mmlu_pro": 69.6,
+      "mmlu_redux": 84.2,
+      "gpqa": 62.0,
+      "supergpqa": 42.8,
+      "aime25": 47.4,
+      "hmmt25": 31.0,
+      "zebralogic": 80.2,
+      "livebench": 63.0,
+      "livecodebench": 35.1,
+      "multiple": 76.8,
+      "aider_polyglot": 12.9,
+      "ifeval": 83.4,
+      "arena_hard": 43.4,
+      "creative_writing": 83.5,
+      "writingbench": 83.4,
+      "bfcl": 61.9,
+      "multiif": 69.0,
+      "mmlu_prox": 61.6,
+      "include": 60.1,
+      "polymath": 31.1
+    }
+  },
+  {
+    "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+    "parameters_b": 30.53,
+    "is_moe": false,
+    "context_length": 262144,
+    "benchmarks": {
+      "arena_overall": 1380,
+      "arena_votes": 2258,
+      "mmlu_pro": 78.4,
+      "mmlu_redux": 89.3,
+      "gpqa": 70.4,
+      "supergpqa": 53.4,
+      "aime25": 61.3,
+      "hmmt25": 43.0,
+      "zebralogic": 90.0,
+      "livebench": 69.0,
+      "livecodebench": 43.2,
+      "multiple": 83.8,
+      "aider_polyglot": 35.6,
+      "ifeval": 84.7,
+      "arena_hard": 69.0,
+      "creative_writing": 86.0,
+      "writingbench": 85.5,
+      "bfcl": 65.1,
+      "multiif": 67.9,
+      "mmlu_prox": 72.0,
+      "include": 71.9,
+      "polymath": 43.1
+    }
+  },
+  {
+    "id": "Qwen/Qwen3-32B",
+    "parameters_b": 32.76,
+    "is_moe": false,
+    "context_length": 40960,
+    "benchmarks": {
+      "arena_overall": 1341,
+      "arena_votes": 4074
+    }
+  },
+  {
+    "id": "zai-org/GLM-4.7-Flash",
+    "parameters_b": 31.22,
+    "is_moe": false,
+    "context_length": 202752,
+    "benchmarks": {
+      "aime25": 91.6,
+      "gpqa": 75.2,
+      "livecodebench": 64.0,
+      "hle": 14.4,
+      "swe_bench_verified": 59.2,
+      "browsecomp": 42.8
+    }
+  },
+  {
+    "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
+    "parameters_b": 81.32,
+    "is_moe": false,
+    "context_length": 262144,
+    "benchmarks": {
+      "livebench_overall": 47.44,
+      "livebench_mathematics": 70.18,
+      "livebench_coding": 68.2,
+      "livebench_language": 66.34,
+      "livebench_data_analysis": 49.78,
+      "livebench_agentic_coding": 10.0,
+      "livebench_reasoning": 54.75,
+      "livebench_if": 19.19,
+      "mmlu_pro": 80.6,
+      "mmlu_redux": 90.9,
+      "gpqa": 72.9,
+      "supergpqa": 58.8,
+      "aime25": 69.5,
+      "hmmt25": 54.1,
+      "livebench": 75.8,
+      "livecodebench": 56.6,
+      "multiple": 87.8,
+      "aider_polyglot": 49.8,
+      "ifeval": 87.6,
+      "arena_hard": 82.7,
+      "creative_writing": 85.3,
+      "writingbench": 87.3,
+      "bfcl": 70.3,
+      "multiif": 75.8,
+      "mmlu_prox": 76.7,
+      "include": 78.9,
+      "polymath": 45.9
+    }
+  },
+  {
+    "id": "Qwen/Qwen3-30B-A3B",
+    "parameters_b": 30.53,
+    "is_moe": false,
+    "context_length": 40960,
+    "benchmarks": {
+      "arena_overall": 1320,
+      "arena_votes": 20360
+    }
+  },
+  {
+    "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+    "parameters_b": 31.58,
+    "is_moe": false,
+    "context_length": 262144,
+    "benchmarks": {
+      "mmlu_pro": 78.3,
+      "livecodebench": 68.3,
+      "scicode": 33.3,
+      "minif2f": 50.0,
+      "terminalbench": 8.5,
+      "swe_bench_verified": 38.8,
+      "bfcl": 53.8,
+      "ifbench": 71.5,
+      "arena_hard": 67.7,
+      "mmlu_prox": 59.5,
+      "aime25": 89.1,
+      "aime25_tools": 99.2,
+      "gpqa": 73.0,
+      "gpqa_tools": 75.0,
+      "hle": 10.6,
+      "hle_tools": 15.5
+    }
+  },
+  {
+    "id": "Qwen/Qwen3-4B-Thinking-2507",
+    "parameters_b": 4.02,
+    "is_moe": false,
+    "context_length": 262144,
+    "benchmarks": {
+      "mmlu_pro": 74.0,
+      "mmlu_redux": 86.1,
+      "gpqa": 65.8,
+      "supergpqa": 47.8,
+      "aime25": 81.3,
+      "hmmt25": 55.5,
+      "livebench": 71.8,
+      "livecodebench": 55.2,
+      "ifeval": 87.4,
+      "arena_hard": 34.9,
+      "creative_writing": 75.6,
+      "writingbench": 83.3,
+      "bfcl": 71.2,
+      "multiif": 77.3,
+      "mmlu_prox": 64.2,
+      "include": 64.4,
+      "polymath": 46.2
+    }
+  },
+  {
+    "id": "Qwen/Qwen3-30B-A3B-Thinking-2507",
+    "parameters_b": 30.53,
+    "is_moe": false,
+    "context_length": 262144,
+    "benchmarks": {
+      "mmlu_pro": 80.9,
+      "mmlu_redux": 91.4,
+      "gpqa": 73.4,
+      "supergpqa": 56.8,
+      "aime25": 85.0,
+      "hmmt25": 71.4,
+      "livebench": 76.8,
+      "livecodebench": 66.0,
+      "ifeval": 88.9,
+      "arena_hard": 56.0,
+      "creative_writing": 84.4,
+      "writingbench": 85.0,
+      "bfcl": 72.4,
+      "multiif": 76.4,
+      "mmlu_prox": 76.4,
+      "include": 74.4,
+      "polymath": 52.6
+    }
+  },
+  {
+    "id": "moonshotai/Kimi-K2-Thinking",
+    "parameters_b": 170.27,
+    "is_moe": false,
+    "context_length": 262144,
+    "benchmarks": {
+      "livebench_overall": 62.28,
+      "livebench_mathematics": 81.1,
+      "livebench_coding": 67.44,
+      "livebench_language": 66.45,
+      "livebench_data_analysis": 52.28,
+      "livebench_agentic_coding": 38.33,
+      "livebench_reasoning": 63.49,
+      "livebench_if": 62.03,
+      "hle": 23.9,
+      "hle_tools": 44.9,
+      "aime25": 94.5,
+      "aime25_tools": 99.1,
+      "hmmt25": 89.4,
+      "hmmt25_tools": 95.1,
+      "gpqa": 84.5,
+      "mmlu_pro": 84.6,
+      "mmlu_redux": 94.4,
+      "healthbench": 58.0,
+      "browsecomp_tools": 60.2,
+      "frames_tools": 87.0,
+      "swe_bench_verified_tools": 71.3,
+      "scicode": 44.8,
+      "livecodebench": 83.1,
+      "terminalbench_tools": 47.1
+    }
+  },
+  {
+    "id": "microsoft/Phi-tiny-MoE-instruct",
+    "parameters_b": 3.76,
+    "is_moe": true,
+    "context_length": 4096,
+    "benchmarks": {
+      "mmlu": 60.83,
+      "mmlu_pro": 36.34,
+      "bbh": 45.58,
+      "humaneval": 58.5,
+      "gsm8k": 78.47
+    }
+  },
+  {
+    "id": "microsoft/Phi-4-reasoning-plus",
+    "parameters_b": 14.66,
+    "is_moe": false,
+    "context_length": 32768,
+    "benchmarks": {
+      "ifeval": 84.9,
+      "arena_hard": 79.0,
+      "humaneval_plus": 92.3,
+      "mmlu_pro": 76.0,
+      "aime24": 81.3,
+      "aime25": 78.0,
+      "omnimath": 81.9,
+      "gpqa": 68.9,
+      "livecodebench": 53.1
+    }
+  },
+  {
+    "id": "microsoft/Phi-4-mini-instruct",
+    "parameters_b": 3.84,
+    "is_moe": false,
+    "context_length": 131072,
+    "benchmarks": {
+      "ifeval": 73.78,
+      "bbh": 38.74,
+      "math_lvl5": 16.99,
+      "gpqa": 7.94,
+      "musr": 6.45,
+      "mmlu_pro": 32.58,
+      "open_llm_avg": 29.41
+    }
+  },
+  {
+    "id": "zai-org/GLM-4.5-Air",
+    "parameters_b": 110.47,
+    "is_moe": false,
+    "context_length": 131072,
+    "benchmarks": {
+      "arena_overall": 1393,
+      "arena_votes": 4306
+    }
+  }
+]

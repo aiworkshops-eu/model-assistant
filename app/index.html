@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Model Recommender</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        background: #0f1117;
+        color: #e0e0e0;
+        line-height: 1.5;
+        min-height: 100vh;
+      }
+
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        padding: 40px 20px;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: #f0f0f0;
+      }
+
+      .subtitle {
+        color: #888;
+        font-size: 0.9rem;
+        margin-bottom: 28px;
+      }
+
+      .input-group {
+        display: flex;
+        gap: 8px;
+        margin-bottom: 16px;
+      }
+
+      textarea {
+        flex: 1;
+        padding: 10px 14px;
+        border: 1px solid #2a2d37;
+        border-radius: 8px;
+        background: #1a1d27;
+        color: #e0e0e0;
+        font-size: 0.9rem;
+        font-family: inherit;
+        resize: vertical;
+        min-height: 44px;
+        max-height: 120px;
+      }
+
+      textarea:focus {
+        outline: none;
+        border-color: #4a6cf7;
+      }
+
+      textarea::placeholder {
+        color: #555;
+      }
+
+      #submit-btn {
+        padding: 10px 20px;
+        border: none;
+        border-radius: 8px;
+        background: #4a6cf7;
+        color: #fff;
+        font-size: 0.9rem;
+        font-weight: 500;
+        cursor: pointer;
+        white-space: nowrap;
+        align-self: flex-end;
+      }
+
+      #submit-btn:hover {
+        background: #3b5ce4;
+      }
+
+      #use-case-chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px;
+        margin-bottom: 32px;
+      }
+
+      .chip {
+        padding: 5px 12px;
+        border: 1px solid #2a2d37;
+        border-radius: 16px;
+        background: #1a1d27;
+        color: #bbb;
+        font-size: 0.8rem;
+        cursor: pointer;
+        transition: all 0.15s;
+      }
+
+      .chip:hover {
+        border-color: #4a6cf7;
+        color: #e0e0e0;
+      }
+      .chip.active {
+        background: #4a6cf7;
+        border-color: #4a6cf7;
+        color: #fff;
+      }
+
+      .model-card {
+        background: #1a1d27;
+        border: 1px solid #2a2d37;
+        border-radius: 10px;
+        margin-bottom: 8px;
+        overflow: hidden;
+      }
+
+      .model-header {
+        display: flex;
+        align-items: center;
+        padding: 14px 16px;
+        cursor: pointer;
+        gap: 14px;
+      }
+
+      .model-header:hover {
+        background: #1e2130;
+      }
+
+      .rank {
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: #666;
+        min-width: 30px;
+      }
+
+      .model-info {
+        flex: 1;
+        min-width: 0;
+      }
+
+      .model-name {
+        display: block;
+        font-weight: 600;
+        font-size: 0.95rem;
+        color: #f0f0f0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+
+      .model-meta {
+        display: block;
+        font-size: 0.75rem;
+        color: #777;
+        margin-top: 2px;
+      }
+
+      .score-area {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        min-width: 160px;
+      }
+
+      .score-bar-bg {
+        flex: 1;
+        height: 6px;
+        background: #2a2d37;
+        border-radius: 3px;
+        overflow: hidden;
+      }
+
+      .score-bar {
+        height: 100%;
+        background: #4a6cf7;
+        border-radius: 3px;
+        transition: width 0.3s;
+      }
+
+      .score-value {
+        font-size: 0.9rem;
+        font-weight: 600;
+        color: #4a6cf7;
+        min-width: 36px;
+        text-align: right;
+      }
+
+      .breakdown {
+        display: none;
+        padding: 0 16px 14px;
+      }
+
+      .model-card.expanded .breakdown {
+        display: block;
+      }
+
+      .breakdown table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.78rem;
+      }
+
+      .breakdown th {
+        text-align: left;
+        padding: 6px 8px;
+        color: #777;
+        font-weight: 500;
+        border-bottom: 1px solid #2a2d37;
+      }
+
+      .breakdown td {
+        padding: 5px 8px;
+        border-bottom: 1px solid #1e2130;
+      }
+
+      .bench-name {
+        color: #bbb;
+        max-width: 200px;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+      }
+
+      .bench-weight,
+      .bench-raw,
+      .bench-norm,
+      .bench-contrib {
+        text-align: right;
+        color: #999;
+        font-variant-numeric: tabular-nums;
+      }
+
+      .no-results {
+        text-align: center;
+        color: #666;
+        padding: 40px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Model Recommender</h1>
+      <p class="subtitle">
+        Describe your use case to find the best-matching open-weight models
+      </p>
+
+      <div class="input-group">
+        <textarea
+          id="query-input"
+          rows="2"
+          placeholder="Describe what you need the model to do..."
+        ></textarea>
+        <button id="submit-btn">Rank</button>
+      </div>
+
+      <div id="use-case-chips"></div>
+      <div id="results"></div>
+    </div>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>
