@@ -1,0 +1,73 @@
+# Model discovery configuration
+# Re-run `uv run scripts/discover_models.py` after editing this file.
+
+# Minimum 30-day download count to auto-discover a model.
+min_downloads: 100_000
+
+# Maximum total parameter count (billions) that could fit 128GB VRAM at Q4.
+# ~187B at Q4 with short context; use 200B as generous upper bound.
+max_parameters_b: 200
+
+# Skip models older than this many days (keeps the list focused on recent releases).
+max_age_days: 365
+
+# Organizations whose models we auto-discover from HuggingFace.
+# Only text-generation + conversational models above min_downloads are included.
+known_orgs:
+  - meta-llama
+  - Qwen
+  - mistralai
+  - deepseek-ai
+  - google
+  - microsoft
+  - nvidia
+  - CohereForAI
+  - alibaba-nlp
+  - internlm
+  - 01-ai
+  - THUDM
+  - tiiuae
+  - databricks
+  - NousResearch
+  - zai-org
+  - MiniMaxAI
+  - moonshotai
+  - h2oai
+
+# Models to always include, even if below download threshold or from unknown orgs.
+# Use full HuggingFace model IDs.
+pin: []
+
+# Models or patterns to always exclude.
+# Supports exact IDs and glob patterns (e.g., "*/tiny-*").
+exclude:
+  - "trl-internal-testing/*"
+  - "llamafactory/*"
+  - "hmellor/*"
+  - "lmstudio-community/*"
+  - "mlx-community/*"
+  - "RedHatAI/*"
+  - "hugging-quants/*"
+  - "QuantTrio/*"
+  - "kosbu/*"
+  - "unsloth/*"
+
+# Patterns in model IDs that indicate a quantized re-upload (not original).
+# These are excluded during auto-discovery.
+quant_patterns:
+  - "-AWQ"
+  - "-GPTQ"
+  - "-GGUF"
+  - "-FP8"
+  - "-BNB"
+  - "-EXL2"
+  - "-MLX"
+  - "-MXFP"
+  - "-gptq-"
+  - "-bnb-"
+  - "quantized"
+  - "-4bit"
+  - "-8bit"
+  - "Q4_"
+  - "Q8_"
+  - "Q6_"

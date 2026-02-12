@@ -1,0 +1,7 @@
+I want to develop a static website that helps users to choose an open model from huggingface for their use case. Models must run with 128GB VRAM, including contexts. Right now the information about models is squattered. I want to start with a script that gathers information about models from:
+
+* Model cards
+* Most important model arena scores
+* Most important benchmarks on leaderboards
+
+First let's collect a list of sources and make a proposal what data fields we need.
