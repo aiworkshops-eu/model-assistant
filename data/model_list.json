@@ -20,7 +20,8 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 40960,
-    "model_card_path": "model_cards/Qwen--Qwen3-0.6B.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-0.6B.md",
+    "benchmarks": {}
   },
   {
     "id": "Qwen/Qwen3-4B",
@@ -43,7 +44,8 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 40960,
-    "model_card_path": "model_cards/Qwen--Qwen3-4B.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-4B.md",
+    "benchmarks": {}
   },
   {
     "id": "Qwen/Qwen3-8B",
@@ -66,7 +68,8 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 40960,
-    "model_card_path": "model_cards/Qwen--Qwen3-8B.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-8B.md",
+    "benchmarks": {}
   },
   {
     "id": "Qwen/Qwen3-1.7B",
@@ -89,7 +92,8 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 40960,
-    "model_card_path": "model_cards/Qwen--Qwen3-1.7B.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-1.7B.md",
+    "benchmarks": {}
   },
   {
     "id": "Qwen/Qwen3-4B-Instruct-2507",
@@ -112,7 +116,29 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 262144,
-    "model_card_path": "model_cards/Qwen--Qwen3-4B-Instruct-2507.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-4B-Instruct-2507.md",
+    "benchmarks": {
+      "mc_mmlu_pro": 69.6,
+      "mc_mmlu_redux": 84.2,
+      "mc_gpqa": 62.0,
+      "mc_supergpqa": 42.8,
+      "mc_aime25": 47.4,
+      "mc_hmmt25": 31.0,
+      "mc_zebralogic": 80.2,
+      "mc_livebench": 63.0,
+      "mc_livecodebench": 35.1,
+      "mc_multiple": 76.8,
+      "mc_aider_polyglot": 12.9,
+      "mc_ifeval": 83.4,
+      "mc_arena_hard": 43.4,
+      "mc_creative_writing": 83.5,
+      "mc_writingbench": 83.4,
+      "mc_bfcl": 61.9,
+      "mc_multiif": 69.0,
+      "mc_mmlu_prox": 61.6,
+      "mc_include": 60.1,
+      "mc_polymath": 31.1
+    }
   },
   {
     "id": "Qwen/Qwen3-30B-A3B-Instruct-2507",
@@ -135,7 +161,31 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 262144,
-    "model_card_path": "model_cards/Qwen--Qwen3-30B-A3B-Instruct-2507.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-30B-A3B-Instruct-2507.md",
+    "benchmarks": {
+      "arena_overall": 1380,
+      "arena_votes": 2258,
+      "mc_mmlu_pro": 78.4,
+      "mc_mmlu_redux": 89.3,
+      "mc_gpqa": 70.4,
+      "mc_supergpqa": 53.4,
+      "mc_aime25": 61.3,
+      "mc_hmmt25": 43.0,
+      "mc_zebralogic": 90.0,
+      "mc_livebench": 69.0,
+      "mc_livecodebench": 43.2,
+      "mc_multiple": 83.8,
+      "mc_aider_polyglot": 35.6,
+      "mc_ifeval": 84.7,
+      "mc_arena_hard": 69.0,
+      "mc_creative_writing": 86.0,
+      "mc_writingbench": 85.5,
+      "mc_bfcl": 65.1,
+      "mc_multiif": 67.9,
+      "mc_mmlu_prox": 72.0,
+      "mc_include": 71.9,
+      "mc_polymath": 43.1
+    }
   },
   {
     "id": "Qwen/Qwen3-32B",
@@ -158,7 +208,11 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 40960,
-    "model_card_path": "model_cards/Qwen--Qwen3-32B.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-32B.md",
+    "benchmarks": {
+      "arena_overall": 1341,
+      "arena_votes": 4074
+    }
   },
   {
     "id": "zai-org/GLM-4.7-Flash",
@@ -181,7 +235,15 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 202752,
-    "model_card_path": "model_cards/zai-org--GLM-4.7-Flash.md"
+    "model_card_path": "model_cards/zai-org--GLM-4.7-Flash.md",
+    "benchmarks": {
+      "mc_aime25": 91.6,
+      "mc_gpqa": 75.2,
+      "mc_livecodebench": 64.0,
+      "mc_hle": 14.4,
+      "mc_swe_bench_verified": 59.2,
+      "mc_browsecomp": 42.8
+    }
   },
   {
     "id": "google/gemma-3-1b-it",
@@ -195,7 +257,8 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": null,
-    "model_card_path": "model_cards/google--gemma-3-1b-it.md"
+    "model_card_path": "model_cards/google--gemma-3-1b-it.md",
+    "benchmarks": {}
   },
   {
     "id": "Qwen/Qwen3-Next-80B-A3B-Instruct",
@@ -218,7 +281,36 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 262144,
-    "model_card_path": "model_cards/Qwen--Qwen3-Next-80B-A3B-Instruct.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-Next-80B-A3B-Instruct.md",
+    "benchmarks": {
+      "livebench_overall": 47.44,
+      "livebench_mathematics": 70.18,
+      "livebench_coding": 68.2,
+      "livebench_language": 66.34,
+      "livebench_data_analysis": 49.78,
+      "livebench_agentic_coding": 10.0,
+      "livebench_reasoning": 54.75,
+      "livebench_if": 19.19,
+      "mc_mmlu_pro": 80.6,
+      "mc_mmlu_redux": 90.9,
+      "mc_gpqa": 72.9,
+      "mc_supergpqa": 58.8,
+      "mc_aime25": 69.5,
+      "mc_hmmt25": 54.1,
+      "mc_livebench": 75.8,
+      "mc_livecodebench": 56.6,
+      "mc_multiple": 87.8,
+      "mc_aider_polyglot": 49.8,
+      "mc_ifeval": 87.6,
+      "mc_arena_hard": 82.7,
+      "mc_creative_writing": 85.3,
+      "mc_writingbench": 87.3,
+      "mc_bfcl": 70.3,
+      "mc_multiif": 75.8,
+      "mc_mmlu_prox": 76.7,
+      "mc_include": 78.9,
+      "mc_polymath": 45.9
+    }
   },
   {
     "id": "Qwen/Qwen3-30B-A3B",
@@ -241,7 +333,11 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 40960,
-    "model_card_path": "model_cards/Qwen--Qwen3-30B-A3B.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-30B-A3B.md",
+    "benchmarks": {
+      "arena_overall": 1320,
+      "arena_votes": 20360
+    }
   },
   {
     "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
@@ -264,7 +360,25 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 262144,
-    "model_card_path": "model_cards/nvidia--NVIDIA-Nemotron-3-Nano-30B-A3B-BF16.md"
+    "model_card_path": "model_cards/nvidia--NVIDIA-Nemotron-3-Nano-30B-A3B-BF16.md",
+    "benchmarks": {
+      "mc_mmlu_pro": 78.3,
+      "mc_livecodebench": 68.3,
+      "mc_scicode": 33.3,
+      "mc_minif2f": 50.0,
+      "mc_terminalbench": 8.5,
+      "mc_swe_bench_verified": 38.8,
+      "mc_bfcl": 53.8,
+      "mc_ifbench": 71.5,
+      "mc_arena_hard": 67.7,
+      "mc_mmlu_prox": 59.5,
+      "mc_aime25": 89.1,
+      "mc_aime25_tools": 99.2,
+      "mc_gpqa": 73.0,
+      "mc_gpqa_tools": 75.0,
+      "mc_hle": 10.6,
+      "mc_hle_tools": 15.5
+    }
   },
   {
     "id": "Qwen/Qwen3-14B",
@@ -287,7 +401,8 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 40960,
-    "model_card_path": "model_cards/Qwen--Qwen3-14B.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-14B.md",
+    "benchmarks": {}
   },
   {
     "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
@@ -310,7 +425,8 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 262144,
-    "model_card_path": "model_cards/Qwen--Qwen3-Coder-30B-A3B-Instruct.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-Coder-30B-A3B-Instruct.md",
+    "benchmarks": {}
   },
   {
     "id": "Qwen/Qwen3-4B-Thinking-2507",
@@ -333,7 +449,26 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 262144,
-    "model_card_path": "model_cards/Qwen--Qwen3-4B-Thinking-2507.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-4B-Thinking-2507.md",
+    "benchmarks": {
+      "mc_mmlu_pro": 74.0,
+      "mc_mmlu_redux": 86.1,
+      "mc_gpqa": 65.8,
+      "mc_supergpqa": 47.8,
+      "mc_aime25": 81.3,
+      "mc_hmmt25": 55.5,
+      "mc_livebench": 71.8,
+      "mc_livecodebench": 55.2,
+      "mc_ifeval": 87.4,
+      "mc_arena_hard": 34.9,
+      "mc_creative_writing": 75.6,
+      "mc_writingbench": 83.3,
+      "mc_bfcl": 71.2,
+      "mc_multiif": 77.3,
+      "mc_mmlu_prox": 64.2,
+      "mc_include": 64.4,
+      "mc_polymath": 46.2
+    }
   },
   {
     "id": "Qwen/Qwen3-30B-A3B-Thinking-2507",
@@ -356,7 +491,26 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 262144,
-    "model_card_path": "model_cards/Qwen--Qwen3-30B-A3B-Thinking-2507.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-30B-A3B-Thinking-2507.md",
+    "benchmarks": {
+      "mc_mmlu_pro": 80.9,
+      "mc_mmlu_redux": 91.4,
+      "mc_gpqa": 73.4,
+      "mc_supergpqa": 56.8,
+      "mc_aime25": 85.0,
+      "mc_hmmt25": 71.4,
+      "mc_livebench": 76.8,
+      "mc_livecodebench": 66.0,
+      "mc_ifeval": 88.9,
+      "mc_arena_hard": 56.0,
+      "mc_creative_writing": 84.4,
+      "mc_writingbench": 85.0,
+      "mc_bfcl": 72.4,
+      "mc_multiif": 76.4,
+      "mc_mmlu_prox": 76.4,
+      "mc_include": 74.4,
+      "mc_polymath": 52.6
+    }
   },
   {
     "id": "moonshotai/Kimi-K2-Thinking",
@@ -379,7 +533,33 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 262144,
-    "model_card_path": "model_cards/moonshotai--Kimi-K2-Thinking.md"
+    "model_card_path": "model_cards/moonshotai--Kimi-K2-Thinking.md",
+    "benchmarks": {
+      "livebench_overall": 62.28,
+      "livebench_mathematics": 81.1,
+      "livebench_coding": 67.44,
+      "livebench_language": 66.45,
+      "livebench_data_analysis": 52.28,
+      "livebench_agentic_coding": 38.33,
+      "livebench_reasoning": 63.49,
+      "livebench_if": 62.03,
+      "mc_hle": 23.9,
+      "mc_hle_tools": 44.9,
+      "mc_aime25": 94.5,
+      "mc_aime25_tools": 99.1,
+      "mc_hmmt25": 89.4,
+      "mc_hmmt25_tools": 95.1,
+      "mc_gpqa": 84.5,
+      "mc_mmlu_pro": 84.6,
+      "mc_mmlu_redux": 94.4,
+      "mc_healthbench": 58.0,
+      "mc_browsecomp_tools": 60.2,
+      "mc_frames_tools": 87.0,
+      "mc_swe_bench_verified_tools": 71.3,
+      "mc_scicode": 44.8,
+      "mc_livecodebench": 83.1,
+      "mc_terminalbench_tools": 47.1
+    }
   },
   {
     "id": "microsoft/Phi-tiny-MoE-instruct",
@@ -405,7 +585,14 @@
     "is_moe": true,
     "supports_vision": false,
     "context_length": 4096,
-    "model_card_path": "model_cards/microsoft--Phi-tiny-MoE-instruct.md"
+    "model_card_path": "model_cards/microsoft--Phi-tiny-MoE-instruct.md",
+    "benchmarks": {
+      "mc_mmlu": 60.83,
+      "mc_mmlu_pro": 36.34,
+      "mc_bbh": 45.58,
+      "mc_humaneval": 58.5,
+      "mc_gsm8k": 78.47
+    }
   },
   {
     "id": "microsoft/Phi-4-reasoning-plus",
@@ -428,7 +615,18 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 32768,
-    "model_card_path": "model_cards/microsoft--Phi-4-reasoning-plus.md"
+    "model_card_path": "model_cards/microsoft--Phi-4-reasoning-plus.md",
+    "benchmarks": {
+      "mc_ifeval": 84.9,
+      "mc_arena_hard": 79.0,
+      "mc_humaneval_plus": 92.3,
+      "mc_mmlu_pro": 76.0,
+      "mc_aime24": 81.3,
+      "mc_aime25": 78.0,
+      "mc_omnimath": 81.9,
+      "mc_gpqa": 68.9,
+      "mc_livecodebench": 53.1
+    }
   },
   {
     "id": "microsoft/Phi-4-mini-instruct",
@@ -452,7 +650,16 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 131072,
-    "model_card_path": "model_cards/microsoft--Phi-4-mini-instruct.md"
+    "model_card_path": "model_cards/microsoft--Phi-4-mini-instruct.md",
+    "benchmarks": {
+      "ifeval": 73.78,
+      "bbh": 38.74,
+      "math_lvl5": 16.99,
+      "gpqa": 7.94,
+      "musr": 6.45,
+      "mmlu_pro": 32.58,
+      "open_llm_avg": 29.41
+    }
   },
   {
     "id": "Qwen/Qwen3-Coder-Next",
@@ -475,7 +682,8 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 262144,
-    "model_card_path": "model_cards/Qwen--Qwen3-Coder-Next.md"
+    "model_card_path": "model_cards/Qwen--Qwen3-Coder-Next.md",
+    "benchmarks": {}
   },
   {
     "id": "zai-org/GLM-4.5-Air",
@@ -498,6 +706,10 @@
     "is_moe": false,
     "supports_vision": false,
     "context_length": 131072,
-    "model_card_path": "model_cards/zai-org--GLM-4.5-Air.md"
+    "model_card_path": "model_cards/zai-org--GLM-4.5-Air.md",
+    "benchmarks": {
+      "arena_overall": 1393,
+      "arena_votes": 4306
+    }
   }
 ]
