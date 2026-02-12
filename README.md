@@ -1,7 +1,13 @@
 # Model Assistant
 
 Curated dataset of open-weight LLMs with benchmark scores from public
-leaderboards and model cards.
+leaderboards and model cards. Not all models have benchmarks, and benchmarks
+might be different across models, so the final result will not be complete. It
+will show you the models for the given use case based on available benchmarks.
+We are working to extend the dataset to include more benchmark sources. Models
+will be update regularly.
+
+The list of models that are available in the app is in `data/model_list.json`.
 
 ## Prerequisites
 
